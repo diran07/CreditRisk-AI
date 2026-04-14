@@ -188,10 +188,4 @@ After a few runs, add measurable outcomes here:
 - Add model registry/versioning and A/B model comparison
 - Add comprehensive unit/integration tests (`pytest`, `vitest`)
 
-## GitHub Quick Start
 
-```bash
-git init
-git add .
-git commit --trailer "Made-with: Cursor" -m "Initial commit: CreditRisk AI dashboard"
-```
